@@ -12,8 +12,6 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite#sa
 	 *
 	 * @see https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite#samesitenone_requires_secure
 	 */
-	public function add_cookie_path_constant() {
 		if ( ! defined( 'COOKIEPATH' ) ) {
 			define( COOKIEPATH, '/;SameSite=None' );
-		}
-	}```
+		}```
